@@ -4,7 +4,9 @@
 
 ### 阅读与体验
 - [四种阅读方式](Four-Ways-to-Explore)
+- [专题馆全景参考](Special-Topics-Reference)
 - [功能与设计](Features-and-Design)
+- [可访问性与响应式设计](Accessibility-and-Responsive-Design)
 
 ### 使用与开发
 - [快速开始](Getting-Started)
@@ -14,6 +16,7 @@
 - [部署指南](Deployment)
 
 ### 许可与答疑
+- [史实准确性与纠错流程](Accuracy-and-Sources)
 - [许可与局限](Licensing-and-Limitations)
 - [常见问题 FAQ](FAQ)
 
